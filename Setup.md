@@ -15,3 +15,7 @@ To setup the policy go to https://dev.epicgames.com/portal/en-US/%Org-Name%/prod
 When creating a multiplayer session make sure to use the EIK "Create EIK Session" rather than the EIK lobby. example node below
 
 ![image](https://github.com/398Studios/UEFXRadio/assets/51074700/b79df9af-528b-4934-8c84-ead3936cc0ba)
+
+# Config
+
+Before you start using the plugin there is one file to edit within the "Plugin/Config" folder and that is the "ERoles" which sets the different roles that players can have.
