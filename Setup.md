@@ -9,3 +9,8 @@ To setup the policy go to https://dev.epicgames.com/portal/en-US/%Org-Name%/prod
 ![image](https://github.com/398Studios/UEFXRadio/assets/51074700/3b1eb2ac-cfb1-47cd-96a1-67e35437d7d3)
 
 ![image](https://github.com/398Studios/UEFXRadio/assets/51074700/98fabd47-60e7-4267-9f46-8aec69c06007)
+
+# Session Type
+
+When creating a multiplayer session make sure to use the EIK "Create EIK Session" rather than the EIK lobby. example node below
+![image](https://github.com/398Studios/UEFXRadio/assets/51074700/b79df9af-528b-4934-8c84-ead3936cc0ba)
