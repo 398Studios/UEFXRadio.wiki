@@ -3,7 +3,6 @@
 This function is used to turn the radio on and off. When the radio is booting it is recommended to disable the power control by using a "NOT Boolean" on the "Get Is Booting" node.
 
 ![image](https://github.com/398Studios/UEFXRadio/assets/51074700/deffabfe-e6dc-462c-b046-12d1daf0fd42)
-_fig 1_
 
 # Change Channel
 _int Channel, Role ERole_ <br>
